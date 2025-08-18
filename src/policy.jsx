@@ -56,11 +56,18 @@ const PrivacyPolicy = () => {
       <h2>Changes to This Policy</h2>
       <p>We may update this Privacy Policy from time to time. Changes will be posted on this page.</p>
 
+      <h2>Data Deletion Request</h2>
+      <p>
+        Users may request deletion of their account and associated data by contacting us at mohit.shirole@gbisinc.com. Once we receive a valid request, the data will be permanently deleted within 2-3 days.
+        <a href="mailto:mohit.shirole@gbisinc.com">mohit.shirole@gbisinc.com</a>
+      </p>
+
       <h2>Contact Information</h2>
       <p>
         If you have any questions about this Privacy Policy, please contact us at:{" "}
         <a href="mailto:mohit.shirole@gbisinc.com">mohit.shirole@gbisinc.com</a>
       </p>
+
     </div>
   );
 };
